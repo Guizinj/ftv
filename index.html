@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#955734">
+  <meta name="description" content="Feras: campeonatos de futevôlei, futebol, society e futsal. Organize peladas e sorteie times.">
+  <title>Feras Futevôlei</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23955734'/%3E%3Cg fill='none' stroke='%23fff7e8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 13h20v15a10 10 0 0 1-20 0ZM22 18H12v5a10 10 0 0 0 10 10M42 18h10v5a10 10 0 0 1-10 10M32 38v11M23 53h18M25 49h14'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/engine.js" defer></script>
+  <script src="assets/js/football-engine.js" defer></script>
+  <script src="assets/js/football-ui.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 3h8v6a4 4 0 0 1-8 0ZM8 5H4v2a4 4 0 0 0 4 4M16 5h4v2a4 4 0 0 1-4 4M12 13v6M8 21h8M9 19h6"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5M17 3v5M3 11h18"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c2 0 4-3 5-6m2-3c2-3 3-3 5-3h3m-4-4 4 4-4 4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 4 12 8-12 8Z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 3v18h17M9 16v-5M14 16V6M19 16v-8"/></symbol>
+    <symbol id="i-bracket" viewBox="0 0 24 24"><path d="M3 4h6v6H3m6-3h6v10H9m-6-3h6v6H3m12-8h6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m15 4 5 5M4 20l5-1L21 7a2 2 0 0 0-5-5L4 14Z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V3h8v3M5 6l1 15h12l1-15M10 10v7M14 10v7"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z"/><path d="m8 12 3 3 5-6"/></symbol>
+  </defs></svg>
+  <a href="#main" class="skip-link">Pular para o conteúdo</a>
+  <aside class="sidebar" aria-label="Menu principal">
+    <a class="brand" href="#/" aria-label="Feras Futevôlei, início"><span class="brand-mark"><svg class="icon"><use href="#i-trophy"/></svg></span><span class="brand-name">FERAS<small>FUTEVÔLEI</small></span></a>
+    <nav class="main-nav"><a href="#/campeonatos" id="nav-tournaments"><svg class="icon"><use href="#i-trophy"/></svg>Campeonatos<span id="nav-count" class="nav-count">0</span></a><button data-action="guide"><svg class="icon"><use href="#i-info"/></svg>Como usar</button></nav>
+    <div id="sidebar-current"></div>
+  </aside>
+  <div class="app-body">
+    <header class="topbar"><a class="mobile-brand" href="#/" aria-label="Feras Futevôlei, início"><span class="brand-mark"><svg class="icon"><use href="#i-trophy"/></svg></span><span class="brand-name">FERAS<small>FUTEVÔLEI</small></span></a><div class="breadcrumb"><strong id="breadcrumb-current">Campeonatos e peladas</strong></div><div class="topbar-actions"><button class="button button-quiet button-small" data-action="backup" aria-label="Gerenciar backup"><svg class="icon"><use href="#i-download"/></svg><span>Backup</span></button><button class="button button-primary button-small" data-action="new" aria-label="Criar campeonato ou pelada"><svg class="icon"><use href="#i-plus"/></svg><span>Criar</span></button></div></header>
+    <div id="storage-warning"></div>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Navegação do campeonato" hidden></nav>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <input type="file" id="import-file" accept=".json,application/json" hidden>
+  <noscript><p class="noscript">Ative o JavaScript para usar o Feras Futevôlei.</p></noscript>
+</body>
+</html>

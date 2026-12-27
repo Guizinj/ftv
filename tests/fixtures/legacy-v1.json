@@ -1,0 +1,1472 @@
+{
+  "version": 1,
+  "tournaments": [
+    {
+      "id": "1c4030fd-bcd2-4997-bb1f-4783c93d2510",
+      "name": "Legado 4 groups",
+      "date": "",
+      "location": "",
+      "format": "groups",
+      "settings": {
+        "points": 18,
+        "winBy": 2,
+        "bestOf": 1,
+        "finalPoints": 18,
+        "finalBestOf": 1,
+        "groupCount": "auto",
+        "qualifiers": 2,
+        "thirdPlace": true
+      },
+      "players": [
+        {
+          "id": "d7156e5f-9738-4cf0-90e5-c3cdbdf996ab",
+          "name": "Atleta 1",
+          "experienced": true
+        },
+        {
+          "id": "a78a01f6-eefb-448a-8ab0-446f8f184955",
+          "name": "Atleta 2",
+          "experienced": true
+        },
+        {
+          "id": "d3d4c511-012f-4e17-a41d-80ff11cc00c8",
+          "name": "Atleta 3",
+          "experienced": true
+        },
+        {
+          "id": "58c7d113-5132-4599-85d5-aeb2a38323d0",
+          "name": "Atleta 4",
+          "experienced": true
+        },
+        {
+          "id": "ac1a0926-6767-4c79-9c0b-2e26e7ec5427",
+          "name": "Atleta 5",
+          "experienced": false
+        },
+        {
+          "id": "026f408d-b8e8-40e6-881a-a166fbff72b2",
+          "name": "Atleta 6",
+          "experienced": false
+        },
+        {
+          "id": "3ae3a179-ed14-46b6-8d22-125fbd408815",
+          "name": "Atleta 7",
+          "experienced": false
+        },
+        {
+          "id": "b811f5bb-c9b2-4d59-a8de-cec7fc3e937f",
+          "name": "Atleta 8",
+          "experienced": false
+        }
+      ],
+      "teams": [],
+      "groups": [],
+      "matches": [],
+      "tiebreakOrders": {},
+      "bracketGenerated": false,
+      "status": "draft",
+      "createdAt": "2026-12-06T16:32:08.042Z",
+      "isDemo": false
+    },
+    {
+      "id": "b18ab9a5-8258-41b8-89d5-b65644e8c810",
+      "name": "Legado 4 knockout",
+      "date": "",
+      "location": "",
+      "format": "knockout",
+      "settings": {
+        "points": 18,
+        "winBy": 2,
+        "bestOf": 1,
+        "finalPoints": 18,
+        "finalBestOf": 1,
+        "groupCount": "auto",
+        "qualifiers": 2,
+        "thirdPlace": true
+      },
+      "players": [
+        {
+          "id": "3c2b5a7d-7dfb-4faf-892d-b3ae412a7db4",
+          "name": "Atleta 1",
+          "experienced": true
+        },
+        {
+          "id": "5f3ffab7-59ca-4629-ac3e-d43a52ca02a8",
+          "name": "Atleta 2",
+          "experienced": true
+        },
+        {
+          "id": "1fcd9bff-2158-480b-b3bc-ba75adb610cf",
+          "name": "Atleta 3",
+          "experienced": true
+        },
+        {
+          "id": "c69d65a8-8970-4eb9-be81-24e64914e043",
+          "name": "Atleta 4",
+          "experienced": true
+        },
+        {
+          "id": "ada06f20-29cf-492f-8e8b-d5a0031f02ce",
+          "name": "Atleta 5",
+          "experienced": false
+        },
+        {
+          "id": "494f1796-e8be-4414-adbf-6171617e0a8e",
+          "name": "Atleta 6",
+          "experienced": false
+        },
+        {
+          "id": "5231970b-2f86-4522-96dc-9d534acfb420",
+          "name": "Atleta 7",
+          "experienced": false
+        },
+        {
+          "id": "718302ea-b94e-494b-8a6a-5108d17436d4",
+          "name": "Atleta 8",
+          "experienced": false
+        }
+      ],
+      "teams": [
+        {
+          "id": "527aa48e-b1b1-410e-ade0-f3c3504e759a",
+          "playerIds": [
+            "3c2b5a7d-7dfb-4faf-892d-b3ae412a7db4",
+            "494f1796-e8be-4414-adbf-6171617e0a8e"
+          ]
+        },
+        {
+          "id": "24ef59aa-6f07-45f7-a09c-26eeca54c8ca",
+          "playerIds": [
+            "1fcd9bff-2158-480b-b3bc-ba75adb610cf",
+            "ada06f20-29cf-492f-8e8b-d5a0031f02ce"
+          ]
+        },
+        {
+          "id": "89af234a-bd73-4d6d-840f-247559ad91f7",
+          "playerIds": [
+            "c69d65a8-8970-4eb9-be81-24e64914e043",
+            "5231970b-2f86-4522-96dc-9d534acfb420"
+          ]
+        },
+        {
+          "id": "e2747bcb-60b5-43a6-a18c-f8c4eb5bc492",
+          "playerIds": [
+            "5f3ffab7-59ca-4629-ac3e-d43a52ca02a8",
+            "718302ea-b94e-494b-8a6a-5108d17436d4"
+          ]
+        }
+      ],
+      "groups": [],
+      "matches": [],
+      "tiebreakOrders": {},
+      "bracketGenerated": false,
+      "status": "drawn",
+      "createdAt": "2026-12-06T16:32:08.044Z",
+      "isDemo": false
+    },
+    {
+      "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b",
+      "name": "Legado 8 groups",
+      "date": "",
+      "location": "",
+      "format": "groups",
+      "settings": {
+        "points": 18,
+        "winBy": 2,
+        "bestOf": 1,
+        "finalPoints": 18,
+        "finalBestOf": 1,
+        "groupCount": "auto",
+        "qualifiers": 2,
+        "thirdPlace": true
+      },
+      "players": [
+        {
+          "id": "612ed800-9314-4b16-99da-d4098479f4b7",
+          "name": "Atleta 1",
+          "experienced": true
+        },
+        {
+          "id": "3118b293-4f55-41bb-bd5c-086bc8ec84df",
+          "name": "Atleta 2",
+          "experienced": true
+        },
+        {
+          "id": "c95c1d28-de39-4c0b-85f7-d20b245e968b",
+          "name": "Atleta 3",
+          "experienced": true
+        },
+        {
+          "id": "1a4a5fb6-4d85-4f33-84af-6ff8edc9116d",
+          "name": "Atleta 4",
+          "experienced": true
+        },
+        {
+          "id": "22ad9f71-9ecf-447c-b9fe-dc38a5b586a1",
+          "name": "Atleta 5",
+          "experienced": true
+        },
+        {
+          "id": "eeab5b5c-6f35-4093-9fbc-c826c8479768",
+          "name": "Atleta 6",
+          "experienced": true
+        },
+        {
+          "id": "1aaf30a5-95db-4274-8436-ffb4518f8020",
+          "name": "Atleta 7",
+          "experienced": true
+        },
+        {
+          "id": "7f1d9125-90a1-42d6-a289-ebe1be76c1b3",
+          "name": "Atleta 8",
+          "experienced": true
+        },
+        {
+          "id": "32e1a6fd-114e-4d0c-bef6-b2b01723eea4",
+          "name": "Atleta 9",
+          "experienced": false
+        },
+        {
+          "id": "b57014f2-303d-4942-a167-d7edea1762d0",
+          "name": "Atleta 10",
+          "experienced": false
+        },
+        {
+          "id": "23bcd472-dd67-4369-a71e-b8b7928f4964",
+          "name": "Atleta 11",
+          "experienced": false
+        },
+        {
+          "id": "dff7ad49-ea60-4b13-a4b6-ed29ddf1de77",
+          "name": "Atleta 12",
+          "experienced": false
+        },
+        {
+          "id": "257e02b6-cf61-4372-becd-75c24a07d3a3",
+          "name": "Atleta 13",
+          "experienced": false
+        },
+        {
+          "id": "e276cd65-cd78-4b34-bfbf-078f0c57ef44",
+          "name": "Atleta 14",
+          "experienced": false
+        },
+        {
+          "id": "25cd60ad-d8c9-4f94-9026-b2cb2d801bf2",
+          "name": "Atleta 15",
+          "experienced": false
+        },
+        {
+          "id": "0c67e89a-dd27-4a73-8476-8de9c60a5868",
+          "name": "Atleta 16",
+          "experienced": false
+        }
+      ],
+      "teams": [
+        {
+          "id": "8bb5432c-e300-49ea-b34f-c5a7313636f7",
+          "playerIds": [
+            "1aaf30a5-95db-4274-8436-ffb4518f8020",
+            "b57014f2-303d-4942-a167-d7edea1762d0"
+          ]
+        },
+        {
+          "id": "76dfbaed-86fe-411e-878e-12faf6cc1b97",
+          "playerIds": [
+            "22ad9f71-9ecf-447c-b9fe-dc38a5b586a1",
+            "32e1a6fd-114e-4d0c-bef6-b2b01723eea4"
+          ]
+        },
+        {
+          "id": "c29587de-730e-47d3-9da2-8998af66188f",
+          "playerIds": [
+            "c95c1d28-de39-4c0b-85f7-d20b245e968b",
+            "257e02b6-cf61-4372-becd-75c24a07d3a3"
+          ]
+        },
+        {
+          "id": "b034b152-0ae3-4e01-9fd5-5ea16adf38ca",
+          "playerIds": [
+            "3118b293-4f55-41bb-bd5c-086bc8ec84df",
+            "e276cd65-cd78-4b34-bfbf-078f0c57ef44"
+          ]
+        },
+        {
+          "id": "c86363d8-08d5-49ee-878d-ef53263321c6",
+          "playerIds": [
+            "eeab5b5c-6f35-4093-9fbc-c826c8479768",
+            "dff7ad49-ea60-4b13-a4b6-ed29ddf1de77"
+          ]
+        },
+        {
+          "id": "f4136c6f-30a3-41e4-a34c-32ce7d04ec2c",
+          "playerIds": [
+            "612ed800-9314-4b16-99da-d4098479f4b7",
+            "23bcd472-dd67-4369-a71e-b8b7928f4964"
+          ]
+        },
+        {
+          "id": "967d859c-faae-47d7-aa91-430cfeaf6342",
+          "playerIds": [
+            "1a4a5fb6-4d85-4f33-84af-6ff8edc9116d",
+            "25cd60ad-d8c9-4f94-9026-b2cb2d801bf2"
+          ]
+        },
+        {
+          "id": "a05f890b-223f-4439-b3d4-c9b79a669ebf",
+          "playerIds": [
+            "7f1d9125-90a1-42d6-a289-ebe1be76c1b3",
+            "0c67e89a-dd27-4a73-8476-8de9c60a5868"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0",
+          "name": "Grupo A",
+          "teamIds": [
+            "8bb5432c-e300-49ea-b34f-c5a7313636f7",
+            "c29587de-730e-47d3-9da2-8998af66188f",
+            "c86363d8-08d5-49ee-878d-ef53263321c6",
+            "967d859c-faae-47d7-aa91-430cfeaf6342"
+          ]
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1",
+          "name": "Grupo B",
+          "teamIds": [
+            "76dfbaed-86fe-411e-878e-12faf6cc1b97",
+            "b034b152-0ae3-4e01-9fd5-5ea16adf38ca",
+            "f4136c6f-30a3-41e4-a34c-32ce7d04ec2c",
+            "a05f890b-223f-4439-b3d4-c9b79a669ebf"
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0-0-0",
+          "stage": "group",
+          "round": 0,
+          "index": 0,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0",
+          "teamA": "8bb5432c-e300-49ea-b34f-c5a7313636f7",
+          "teamB": "967d859c-faae-47d7-aa91-430cfeaf6342",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "8bb5432c-e300-49ea-b34f-c5a7313636f7",
+          "loser": "967d859c-faae-47d7-aa91-430cfeaf6342",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0-0-1",
+          "stage": "group",
+          "round": 0,
+          "index": 1,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0",
+          "teamA": "c29587de-730e-47d3-9da2-8998af66188f",
+          "teamB": "c86363d8-08d5-49ee-878d-ef53263321c6",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "c29587de-730e-47d3-9da2-8998af66188f",
+          "loser": "c86363d8-08d5-49ee-878d-ef53263321c6",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1-0-0",
+          "stage": "group",
+          "round": 0,
+          "index": 0,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1",
+          "teamA": "76dfbaed-86fe-411e-878e-12faf6cc1b97",
+          "teamB": "a05f890b-223f-4439-b3d4-c9b79a669ebf",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "76dfbaed-86fe-411e-878e-12faf6cc1b97",
+          "loser": "a05f890b-223f-4439-b3d4-c9b79a669ebf",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1-0-1",
+          "stage": "group",
+          "round": 0,
+          "index": 1,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1",
+          "teamA": "b034b152-0ae3-4e01-9fd5-5ea16adf38ca",
+          "teamB": "f4136c6f-30a3-41e4-a34c-32ce7d04ec2c",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0-1-0",
+          "stage": "group",
+          "round": 1,
+          "index": 0,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0",
+          "teamA": "8bb5432c-e300-49ea-b34f-c5a7313636f7",
+          "teamB": "c86363d8-08d5-49ee-878d-ef53263321c6",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0-1-1",
+          "stage": "group",
+          "round": 1,
+          "index": 1,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0",
+          "teamA": "967d859c-faae-47d7-aa91-430cfeaf6342",
+          "teamB": "c29587de-730e-47d3-9da2-8998af66188f",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1-1-0",
+          "stage": "group",
+          "round": 1,
+          "index": 0,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1",
+          "teamA": "76dfbaed-86fe-411e-878e-12faf6cc1b97",
+          "teamB": "f4136c6f-30a3-41e4-a34c-32ce7d04ec2c",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1-1-1",
+          "stage": "group",
+          "round": 1,
+          "index": 1,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1",
+          "teamA": "a05f890b-223f-4439-b3d4-c9b79a669ebf",
+          "teamB": "b034b152-0ae3-4e01-9fd5-5ea16adf38ca",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0-2-0",
+          "stage": "group",
+          "round": 2,
+          "index": 0,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0",
+          "teamA": "8bb5432c-e300-49ea-b34f-c5a7313636f7",
+          "teamB": "c29587de-730e-47d3-9da2-8998af66188f",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0-2-1",
+          "stage": "group",
+          "round": 2,
+          "index": 1,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-0",
+          "teamA": "c86363d8-08d5-49ee-878d-ef53263321c6",
+          "teamB": "967d859c-faae-47d7-aa91-430cfeaf6342",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1-2-0",
+          "stage": "group",
+          "round": 2,
+          "index": 0,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1",
+          "teamA": "76dfbaed-86fe-411e-878e-12faf6cc1b97",
+          "teamB": "b034b152-0ae3-4e01-9fd5-5ea16adf38ca",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-g-41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1-2-1",
+          "stage": "group",
+          "round": 2,
+          "index": 1,
+          "groupId": "41adfef1-91e1-44d8-8f8f-b124c2aced4b-group-1",
+          "teamA": "f4136c6f-30a3-41e4-a34c-32ce7d04ec2c",
+          "teamB": "a05f890b-223f-4439-b3d4-c9b79a669ebf",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        }
+      ],
+      "tiebreakOrders": {},
+      "bracketGenerated": false,
+      "status": "active",
+      "createdAt": "2026-12-06T16:32:08.046Z",
+      "isDemo": false
+    },
+    {
+      "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7",
+      "name": "Legado 8 groups",
+      "date": "",
+      "location": "",
+      "format": "groups",
+      "settings": {
+        "points": 18,
+        "winBy": 2,
+        "bestOf": 1,
+        "finalPoints": 18,
+        "finalBestOf": 1,
+        "groupCount": "auto",
+        "qualifiers": 2,
+        "thirdPlace": true
+      },
+      "players": [
+        {
+          "id": "9d942282-e319-4e6d-833c-418e51110734",
+          "name": "Atleta 1",
+          "experienced": true
+        },
+        {
+          "id": "24ad8c37-1d7d-4e0b-ac0a-33266d0e1b6e",
+          "name": "Atleta 2",
+          "experienced": true
+        },
+        {
+          "id": "3a363c98-6db1-414b-b9ba-632f8b417ad8",
+          "name": "Atleta 3",
+          "experienced": true
+        },
+        {
+          "id": "15c493e8-0a58-463f-b756-01c36819c9aa",
+          "name": "Atleta 4",
+          "experienced": true
+        },
+        {
+          "id": "31b048a9-a5ef-406b-96b9-506bc9588093",
+          "name": "Atleta 5",
+          "experienced": true
+        },
+        {
+          "id": "2aa39901-592d-47f3-a925-742549c64eb4",
+          "name": "Atleta 6",
+          "experienced": true
+        },
+        {
+          "id": "cc17ecc3-56b8-415d-9689-e0616878eca3",
+          "name": "Atleta 7",
+          "experienced": true
+        },
+        {
+          "id": "679be486-a2f1-46bd-a6a1-45c1695b7e73",
+          "name": "Atleta 8",
+          "experienced": true
+        },
+        {
+          "id": "29b6dd1e-e82f-430e-ad19-0f9e480373f2",
+          "name": "Atleta 9",
+          "experienced": false
+        },
+        {
+          "id": "865c8fd6-ed89-4348-acb4-5b0019294f00",
+          "name": "Atleta 10",
+          "experienced": false
+        },
+        {
+          "id": "105fdce4-e7df-4457-9f5a-06693a5a3ece",
+          "name": "Atleta 11",
+          "experienced": false
+        },
+        {
+          "id": "0ed658c2-6eb6-43b8-8115-0ea142999356",
+          "name": "Atleta 12",
+          "experienced": false
+        },
+        {
+          "id": "1a9a5853-d437-4a06-9585-6a98e5b6233b",
+          "name": "Atleta 13",
+          "experienced": false
+        },
+        {
+          "id": "b96518c8-4c87-46db-888c-fcf13a4c0b0e",
+          "name": "Atleta 14",
+          "experienced": false
+        },
+        {
+          "id": "0ab558c8-5c52-4fea-bc96-e9aaf10cf6c9",
+          "name": "Atleta 15",
+          "experienced": false
+        },
+        {
+          "id": "553d5030-2b1b-4eba-9966-ce608c4088a3",
+          "name": "Atleta 16",
+          "experienced": false
+        }
+      ],
+      "teams": [
+        {
+          "id": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "playerIds": [
+            "3a363c98-6db1-414b-b9ba-632f8b417ad8",
+            "29b6dd1e-e82f-430e-ad19-0f9e480373f2"
+          ]
+        },
+        {
+          "id": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "playerIds": [
+            "2aa39901-592d-47f3-a925-742549c64eb4",
+            "b96518c8-4c87-46db-888c-fcf13a4c0b0e"
+          ]
+        },
+        {
+          "id": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "playerIds": [
+            "24ad8c37-1d7d-4e0b-ac0a-33266d0e1b6e",
+            "553d5030-2b1b-4eba-9966-ce608c4088a3"
+          ]
+        },
+        {
+          "id": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "playerIds": [
+            "9d942282-e319-4e6d-833c-418e51110734",
+            "105fdce4-e7df-4457-9f5a-06693a5a3ece"
+          ]
+        },
+        {
+          "id": "ccb4406d-0527-4568-9c17-7f4969cbe5a3",
+          "playerIds": [
+            "cc17ecc3-56b8-415d-9689-e0616878eca3",
+            "865c8fd6-ed89-4348-acb4-5b0019294f00"
+          ]
+        },
+        {
+          "id": "654a198e-5325-4628-a0c2-53f0248546f1",
+          "playerIds": [
+            "15c493e8-0a58-463f-b756-01c36819c9aa",
+            "0ed658c2-6eb6-43b8-8115-0ea142999356"
+          ]
+        },
+        {
+          "id": "ce3f1677-8219-4721-9281-b8ca2a4c4c85",
+          "playerIds": [
+            "31b048a9-a5ef-406b-96b9-506bc9588093",
+            "1a9a5853-d437-4a06-9585-6a98e5b6233b"
+          ]
+        },
+        {
+          "id": "1b7a9f13-52e8-4101-8223-4ee1dfe923f3",
+          "playerIds": [
+            "679be486-a2f1-46bd-a6a1-45c1695b7e73",
+            "0ab558c8-5c52-4fea-bc96-e9aaf10cf6c9"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0",
+          "name": "Grupo A",
+          "teamIds": [
+            "0e4335af-1043-46c8-a853-d6295dafa9b7",
+            "354e294c-9282-4f92-a51c-0353b51a39e1",
+            "ccb4406d-0527-4568-9c17-7f4969cbe5a3",
+            "ce3f1677-8219-4721-9281-b8ca2a4c4c85"
+          ]
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1",
+          "name": "Grupo B",
+          "teamIds": [
+            "f2788795-3192-4e6c-8641-4295c4e14b6a",
+            "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+            "654a198e-5325-4628-a0c2-53f0248546f1",
+            "1b7a9f13-52e8-4101-8223-4ee1dfe923f3"
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0-0-0",
+          "stage": "group",
+          "round": 0,
+          "index": 0,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0",
+          "teamA": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "teamB": "ce3f1677-8219-4721-9281-b8ca2a4c4c85",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "loser": "ce3f1677-8219-4721-9281-b8ca2a4c4c85",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0-0-1",
+          "stage": "group",
+          "round": 0,
+          "index": 1,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0",
+          "teamA": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "teamB": "ccb4406d-0527-4568-9c17-7f4969cbe5a3",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "loser": "ccb4406d-0527-4568-9c17-7f4969cbe5a3",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1-0-0",
+          "stage": "group",
+          "round": 0,
+          "index": 0,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1",
+          "teamA": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "teamB": "1b7a9f13-52e8-4101-8223-4ee1dfe923f3",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "loser": "1b7a9f13-52e8-4101-8223-4ee1dfe923f3",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1-0-1",
+          "stage": "group",
+          "round": 0,
+          "index": 1,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1",
+          "teamA": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "teamB": "654a198e-5325-4628-a0c2-53f0248546f1",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "loser": "654a198e-5325-4628-a0c2-53f0248546f1",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0-1-0",
+          "stage": "group",
+          "round": 1,
+          "index": 0,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0",
+          "teamA": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "teamB": "ccb4406d-0527-4568-9c17-7f4969cbe5a3",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "loser": "ccb4406d-0527-4568-9c17-7f4969cbe5a3",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0-1-1",
+          "stage": "group",
+          "round": 1,
+          "index": 1,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0",
+          "teamA": "ce3f1677-8219-4721-9281-b8ca2a4c4c85",
+          "teamB": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              10,
+              18
+            ]
+          ],
+          "winner": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "loser": "ce3f1677-8219-4721-9281-b8ca2a4c4c85",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1-1-0",
+          "stage": "group",
+          "round": 1,
+          "index": 0,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1",
+          "teamA": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "teamB": "654a198e-5325-4628-a0c2-53f0248546f1",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "loser": "654a198e-5325-4628-a0c2-53f0248546f1",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1-1-1",
+          "stage": "group",
+          "round": 1,
+          "index": 1,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1",
+          "teamA": "1b7a9f13-52e8-4101-8223-4ee1dfe923f3",
+          "teamB": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              10,
+              18
+            ]
+          ],
+          "winner": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "loser": "1b7a9f13-52e8-4101-8223-4ee1dfe923f3",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0-2-0",
+          "stage": "group",
+          "round": 2,
+          "index": 0,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0",
+          "teamA": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "teamB": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "loser": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0-2-1",
+          "stage": "group",
+          "round": 2,
+          "index": 1,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-0",
+          "teamA": "ccb4406d-0527-4568-9c17-7f4969cbe5a3",
+          "teamB": "ce3f1677-8219-4721-9281-b8ca2a4c4c85",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "ccb4406d-0527-4568-9c17-7f4969cbe5a3",
+          "loser": "ce3f1677-8219-4721-9281-b8ca2a4c4c85",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1-2-0",
+          "stage": "group",
+          "round": 2,
+          "index": 0,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1",
+          "teamA": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "teamB": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "loser": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-g-1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1-2-1",
+          "stage": "group",
+          "round": 2,
+          "index": 1,
+          "groupId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-group-1",
+          "teamA": "654a198e-5325-4628-a0c2-53f0248546f1",
+          "teamB": "1b7a9f13-52e8-4101-8223-4ee1dfe923f3",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "654a198e-5325-4628-a0c2-53f0248546f1",
+          "loser": "1b7a9f13-52e8-4101-8223-4ee1dfe923f3",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-ko-0-0",
+          "stage": "knockout",
+          "round": 0,
+          "index": 0,
+          "groupId": null,
+          "teamA": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "teamB": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "loser": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-ko-0-1",
+          "stage": "knockout",
+          "round": 0,
+          "index": 1,
+          "groupId": null,
+          "teamA": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "teamB": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "loser": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-ko-1-0",
+          "stage": "knockout",
+          "round": 1,
+          "index": 0,
+          "groupId": null,
+          "teamA": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "teamB": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "sourceA": {
+            "matchId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-ko-0-0",
+            "result": "winner"
+          },
+          "sourceB": {
+            "matchId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-ko-0-1",
+            "result": "winner"
+          },
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "0e4335af-1043-46c8-a853-d6295dafa9b7",
+          "loser": "f2788795-3192-4e6c-8641-4295c4e14b6a",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        },
+        {
+          "id": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-third",
+          "stage": "third",
+          "round": 1,
+          "index": 0,
+          "groupId": null,
+          "teamA": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "teamB": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "sourceA": {
+            "matchId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-ko-0-0",
+            "result": "loser"
+          },
+          "sourceB": {
+            "matchId": "1befe5cf-b043-4b61-851e-c4fe4b36d5d7-ko-0-1",
+            "result": "loser"
+          },
+          "scores": [
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "817bf1ea-eec0-4dd3-a626-bfd596e9e18f",
+          "loser": "354e294c-9282-4f92-a51c-0353b51a39e1",
+          "resolved": true,
+          "bye": false,
+          "thirdSetPoints": 15
+        }
+      ],
+      "tiebreakOrders": {},
+      "bracketGenerated": true,
+      "status": "finished",
+      "createdAt": "2026-12-06T16:32:08.047Z",
+      "isDemo": false
+    },
+    {
+      "id": "b5156558-d611-4169-b7f1-f92f36e6baa5",
+      "name": "Legado 5 knockout",
+      "date": "",
+      "location": "",
+      "format": "knockout",
+      "settings": {
+        "points": 18,
+        "winBy": 2,
+        "bestOf": 1,
+        "finalPoints": 18,
+        "finalBestOf": 1,
+        "groupCount": "auto",
+        "qualifiers": 2,
+        "thirdPlace": true
+      },
+      "players": [
+        {
+          "id": "f5447883-dd0a-4e6c-b057-b6fae8c509ef",
+          "name": "Atleta 1",
+          "experienced": true
+        },
+        {
+          "id": "fe8536fa-5993-48a3-8d5a-9c4190d6edf3",
+          "name": "Atleta 2",
+          "experienced": true
+        },
+        {
+          "id": "97d460d2-f32d-457b-a654-71d0c1a81887",
+          "name": "Atleta 3",
+          "experienced": true
+        },
+        {
+          "id": "ead24a78-a288-4e55-b5a5-7e93de226a7e",
+          "name": "Atleta 4",
+          "experienced": true
+        },
+        {
+          "id": "d6cfb219-f291-4a2b-a598-844a27227166",
+          "name": "Atleta 5",
+          "experienced": true
+        },
+        {
+          "id": "b85c90e4-e327-4c76-87b3-54e911d9bc00",
+          "name": "Atleta 6",
+          "experienced": false
+        },
+        {
+          "id": "4cef7e90-a476-455d-9428-8791dd3c434d",
+          "name": "Atleta 7",
+          "experienced": false
+        },
+        {
+          "id": "9953bae3-7eda-4015-a358-710d933ce2e3",
+          "name": "Atleta 8",
+          "experienced": false
+        },
+        {
+          "id": "da7c049c-7861-4d71-9b48-cd8f6520c563",
+          "name": "Atleta 9",
+          "experienced": false
+        },
+        {
+          "id": "0523ed9d-a0da-4a08-b694-de105140e0a3",
+          "name": "Atleta 10",
+          "experienced": false
+        }
+      ],
+      "teams": [
+        {
+          "id": "98f9f1f8-0f33-4106-9051-1177390b2c2f",
+          "playerIds": [
+            "fe8536fa-5993-48a3-8d5a-9c4190d6edf3",
+            "9953bae3-7eda-4015-a358-710d933ce2e3"
+          ]
+        },
+        {
+          "id": "a2cc1d70-f54b-42ec-a9d1-542372f1933a",
+          "playerIds": [
+            "d6cfb219-f291-4a2b-a598-844a27227166",
+            "4cef7e90-a476-455d-9428-8791dd3c434d"
+          ]
+        },
+        {
+          "id": "5f0211f2-13ac-4397-9e56-0724dccb0919",
+          "playerIds": [
+            "97d460d2-f32d-457b-a654-71d0c1a81887",
+            "da7c049c-7861-4d71-9b48-cd8f6520c563"
+          ]
+        },
+        {
+          "id": "cb41286d-cffd-4a17-8da8-7c212591ca68",
+          "playerIds": [
+            "ead24a78-a288-4e55-b5a5-7e93de226a7e",
+            "0523ed9d-a0da-4a08-b694-de105140e0a3"
+          ]
+        },
+        {
+          "id": "b835c1a5-70f4-42ad-b9cd-2dd778bd62ec",
+          "playerIds": [
+            "f5447883-dd0a-4e6c-b057-b6fae8c509ef",
+            "b85c90e4-e327-4c76-87b3-54e911d9bc00"
+          ]
+        }
+      ],
+      "groups": [],
+      "matches": [
+        {
+          "id": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-0-0",
+          "stage": "knockout",
+          "round": 0,
+          "index": 0,
+          "groupId": null,
+          "teamA": "98f9f1f8-0f33-4106-9051-1177390b2c2f",
+          "teamB": null,
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": "98f9f1f8-0f33-4106-9051-1177390b2c2f",
+          "loser": null,
+          "resolved": true,
+          "bye": true
+        },
+        {
+          "id": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-0-1",
+          "stage": "knockout",
+          "round": 0,
+          "index": 1,
+          "groupId": null,
+          "teamA": "cb41286d-cffd-4a17-8da8-7c212591ca68",
+          "teamB": "b835c1a5-70f4-42ad-b9cd-2dd778bd62ec",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-0-2",
+          "stage": "knockout",
+          "round": 0,
+          "index": 2,
+          "groupId": null,
+          "teamA": "a2cc1d70-f54b-42ec-a9d1-542372f1933a",
+          "teamB": null,
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": "a2cc1d70-f54b-42ec-a9d1-542372f1933a",
+          "loser": null,
+          "resolved": true,
+          "bye": true
+        },
+        {
+          "id": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-0-3",
+          "stage": "knockout",
+          "round": 0,
+          "index": 3,
+          "groupId": null,
+          "teamA": "5f0211f2-13ac-4397-9e56-0724dccb0919",
+          "teamB": null,
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [],
+          "winner": "5f0211f2-13ac-4397-9e56-0724dccb0919",
+          "loser": null,
+          "resolved": true,
+          "bye": true
+        },
+        {
+          "id": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-1-0",
+          "stage": "knockout",
+          "round": 1,
+          "index": 0,
+          "groupId": null,
+          "teamA": "98f9f1f8-0f33-4106-9051-1177390b2c2f",
+          "teamB": null,
+          "sourceA": {
+            "matchId": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-0-0",
+            "result": "winner"
+          },
+          "sourceB": {
+            "matchId": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-0-1",
+            "result": "winner"
+          },
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-1-1",
+          "stage": "knockout",
+          "round": 1,
+          "index": 1,
+          "groupId": null,
+          "teamA": "a2cc1d70-f54b-42ec-a9d1-542372f1933a",
+          "teamB": "5f0211f2-13ac-4397-9e56-0724dccb0919",
+          "sourceA": {
+            "matchId": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-0-2",
+            "result": "winner"
+          },
+          "sourceB": {
+            "matchId": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-0-3",
+            "result": "winner"
+          },
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-2-0",
+          "stage": "knockout",
+          "round": 2,
+          "index": 0,
+          "groupId": null,
+          "teamA": null,
+          "teamB": null,
+          "sourceA": {
+            "matchId": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-1-0",
+            "result": "winner"
+          },
+          "sourceB": {
+            "matchId": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-1-1",
+            "result": "winner"
+          },
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        },
+        {
+          "id": "b5156558-d611-4169-b7f1-f92f36e6baa5-third",
+          "stage": "third",
+          "round": 2,
+          "index": 0,
+          "groupId": null,
+          "teamA": null,
+          "teamB": null,
+          "sourceA": {
+            "matchId": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-1-0",
+            "result": "loser"
+          },
+          "sourceB": {
+            "matchId": "b5156558-d611-4169-b7f1-f92f36e6baa5-ko-1-1",
+            "result": "loser"
+          },
+          "scores": [],
+          "winner": null,
+          "loser": null,
+          "resolved": false,
+          "bye": false
+        }
+      ],
+      "tiebreakOrders": {},
+      "bracketGenerated": true,
+      "status": "active",
+      "createdAt": "2026-12-06T16:32:08.050Z",
+      "isDemo": false
+    },
+    {
+      "id": "5c6a155b-a1d9-4307-8328-7d89e92a658b",
+      "name": "Legado 2 knockout",
+      "date": "",
+      "location": "",
+      "format": "knockout",
+      "settings": {
+        "points": 18,
+        "winBy": 2,
+        "bestOf": 1,
+        "finalPoints": 18,
+        "finalBestOf": 3,
+        "groupCount": "auto",
+        "qualifiers": 2,
+        "thirdPlace": true
+      },
+      "players": [
+        {
+          "id": "6384ea38-bf8d-47c2-8714-231ed5588b44",
+          "name": "Atleta 1",
+          "experienced": true
+        },
+        {
+          "id": "94b44df2-9fe2-478c-9614-8da1efa659ca",
+          "name": "Atleta 2",
+          "experienced": true
+        },
+        {
+          "id": "73789d5f-17c9-48d4-b654-70dd4ec0ecb9",
+          "name": "Atleta 3",
+          "experienced": false
+        },
+        {
+          "id": "04fef6ee-92c1-4691-939d-c22e1bc27591",
+          "name": "Atleta 4",
+          "experienced": false
+        }
+      ],
+      "teams": [
+        {
+          "id": "4ee28647-fb73-469b-8b6f-0875f68b1a67",
+          "playerIds": [
+            "94b44df2-9fe2-478c-9614-8da1efa659ca",
+            "73789d5f-17c9-48d4-b654-70dd4ec0ecb9"
+          ]
+        },
+        {
+          "id": "1791a332-ec3c-4117-b559-f1975cf5ae2d",
+          "playerIds": [
+            "6384ea38-bf8d-47c2-8714-231ed5588b44",
+            "04fef6ee-92c1-4691-939d-c22e1bc27591"
+          ]
+        }
+      ],
+      "groups": [],
+      "matches": [
+        {
+          "id": "5c6a155b-a1d9-4307-8328-7d89e92a658b-ko-0-0",
+          "stage": "knockout",
+          "round": 0,
+          "index": 0,
+          "groupId": null,
+          "teamA": "4ee28647-fb73-469b-8b6f-0875f68b1a67",
+          "teamB": "1791a332-ec3c-4117-b559-f1975cf5ae2d",
+          "sourceA": null,
+          "sourceB": null,
+          "scores": [
+            [
+              18,
+              10
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              18,
+              10
+            ]
+          ],
+          "winner": "4ee28647-fb73-469b-8b6f-0875f68b1a67",
+          "loser": "1791a332-ec3c-4117-b559-f1975cf5ae2d",
+          "resolved": true,
+          "bye": false
+        }
+      ],
+      "tiebreakOrders": {},
+      "bracketGenerated": true,
+      "status": "finished",
+      "createdAt": "2026-12-06T16:32:08.052Z",
+      "isDemo": false
+    }
+  ]
+}
